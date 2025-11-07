@@ -1,0 +1,95 @@
+.logo {
+    height: 75px;
+    width: 75px;
+    background-color: darkgrey;
+    border-radius: 50%;
+    background-image: url(https://smkwikrama.sch.id/assets2/wikrama-logo.png);
+    background-size: cover;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+body {
+  background-color: #EFE9E3
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Flexbox agar form dan output sejajar */
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap; /* otomatis pindah ke bawah di layar kecil */
+}
+
+/* FORM */
+.form-container {
+  flex: 1;
+  min-width: 300px;
+  max-width: 400px;
+}
+
+.form-container label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.form-container input,
+.form-container textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+.gender {
+  margin-top: 5px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  background: #C9B59C;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #C4A484;
+}
+
+/* OUTPUT */
+.output-container {
+  flex: 1;
+  min-width: 300px;
+  max-width: 400px;
+  border: 1px solid #333;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #f8f8f8;
+}
+
+.output-container p {
+  margin: 5px 0;
+}
+
